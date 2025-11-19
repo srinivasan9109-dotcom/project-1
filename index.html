@@ -1,77 +1,78 @@
-<!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Bill</title>
     <style>
-        div{
-            background-color: black;
-            color: white;
-            margin: 20px;
-            
+        body{
+            font-family: Arial, sans-serif;
+        margin: 40px;
         }
-        table{
-            padding: 20px;
+        .table{
+        max-width: 800px;
+        margin: auto;
+        padding: 20px;
+        border: 1px solid #eee;
         }
+            table{
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        }
+        .text-right{
+            text-align: right;
+    }
+    .total-row{
+        font-weight: bold;
+    }
     </style>
-
 </head>
+<br><br><br><br><br><br><br>
 <body>
-    <center>
-     <div>
-     <br>
-      <hr>
-    <h1>delivery login
-    </h1>
-    <br>
-    <hr>
-    <table >
-        <tbody>
-            <tr>
-                <td>Name</td>
-                <td><input type="text" placeholder="enter your name"></td>
-         
-            </tr>
-            <tr>
-                <td>Age</td>
-                <td><input type="number" placeholder="enter your age"></td>
-            </tr>
-            <tr>
-                <td>Date of birth</td>
-                <td><input type="date"></td>
-            </tr>
-            <tr>
-                <td>Gender</td>
-                <td><input type="radio" name="gender">male
-                    <input type="radio" name="gender">female
-                </td>
-            </tr>
-            <tr>
-                <td>Mobile no</td>
-                <td><input type="text" placeholder="enter your no"></td>
-            </tr>
-            <tr>
-                <td>Email</td>
-                <td><input type="email" placeholder="email"></td>
-            </tr>
-            <tr>
-                <td>upload your id</td>
-                <td><input type="file"></td>
 
+    <div class="table">
+        <h2> Invoice Bill</h2>
+        <p><strong>Invoice No:</strong> 001</p>
+        <strong>Date:</strong> 20 Nov 2025<br>
+        <strong>Bill To:</strong> Srinivasan</p>
+
+        <table border="1px">
+            <tr>
+                 <th>No</th>
+                 <th>Description</th>
+                 <th>Qty</th>
+                 <th>Unit Price</th>
+                 <th>Amount</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Web Design Service</td>
+                <td>2</td>
+                <td class="text-right">$1500</td>
+                <td class="text-right">$3000</td>
             </tr>
             <tr>
-                <td> I agree the Terms & Conditions</td>
-                <td><input type="radio" placeholder="agree">agree
-                    <input type="radio" placeholder="disagree">disagree
-                </td>
+                <td>2</td>
+                <td>Hosting (1 Year)</td>
+                <td>1</td>
+                <td class="text-right">$800</td>
+                <td class="text-right">$800</td>
             </tr>
-           
-                                    
-   
-        </tbody>
-    </table>
+
+            <tr class="total-row">
+            <td colspan="4" class="text-right">Tax (18%)</td>
+            <td class="text-right">₹1200</td>
+        </tr>
+
+        <tr class="total-row">
+            <td colspan="4" class="text-right">Total</td>
+            <td class="text-right">₹5000</td>
+        </tr>
+        </table>
+        <p><strong>Payment Method:</strong>Bank Transfer <br>
+        <strong>Note:</strong>Thank You For Your Business
+        </p>
     </div>
-    <button>submit</button>
-    <br>
-    <hr>
-         <footer>@contect 9876575382</footer>
-
-      </center>     
 </body>
+</html>
